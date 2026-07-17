@@ -1,0 +1,53 @@
+{
+  "name": "world-bank-indicators-mcp",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for World Bank Indicators data",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/src/server.js",
+  "types": "./dist/src/server.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/server.d.ts",
+      "import": "./dist/src/server.js"
+    },
+    "./world-bank": {
+      "types": "./dist/src/world-bank.d.ts",
+      "import": "./dist/src/world-bank.js"
+    }
+  },
+  "bin": {
+    "world-bank-indicators-mcp": "./dist/src/index.js"
+  },
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ryanngit/world-bank-indicators-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ryanngit/world-bank-indicators-mcp/issues"
+  },
+  "homepage": "https://github.com/ryanngit/world-bank-indicators-mcp#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "verify": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+dist/
+mcp-smoke-out/
+.mcp-smoke/
+.DS_Store
