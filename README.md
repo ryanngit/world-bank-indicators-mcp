@@ -1,7 +1,7 @@
 # World Bank Indicators MCP Server
 
 Read-only Model Context Protocol server for country and economic data from the
-[World Bank Indicators API](https://api.worldbank.org/v2/). No API key or
+[World Bank Indicators API](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation). No API key or
 credentials are required. This independent project is not affiliated with or
 endorsed by the World Bank Group.
 
