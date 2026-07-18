@@ -1,5 +1,6 @@
 {
   "name": "world-bank-indicators-mcp",
+  "mcpName": "io.github.ryanngit/world-bank-indicators-mcp",
   "version": "0.1.0",
   "description": "Read-only MCP server for World Bank Indicators data",
   "license": "MIT",
