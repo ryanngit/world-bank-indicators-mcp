@@ -1,5 +1,7 @@
 # World Bank Indicators MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ryanngit-world-bank-indicators-mcp-eabfd3ca/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ryanngit-world-bank-indicators-mcp-eabfd3ca)
+
 Read-only Model Context Protocol server for country and economic data from the
 [World Bank Indicators API](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation). No API key or
 credentials are required. This independent project is not affiliated with or
